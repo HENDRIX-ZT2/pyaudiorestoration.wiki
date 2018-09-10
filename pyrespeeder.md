@@ -3,25 +3,6 @@ Remove tape wow and flutter from audio recordings via their spectra. A simple so
 
 ![Imgur](https://i.imgur.com/iodF5NB.jpg)
 
-### Installation
-You need to have installed:
-- python 3.6
-- numpy
-- numba
-- [pysoundfile](https://pysoundfile.readthedocs.io/)
-- scipy
-- pyQt5
-- [vispy](vispy.org)
-- [pyFFTW](https://github.com/pyFFTW/pyFFTW) (_optional_ speedup) Note for python 3.6 users on windows - to install pyFFTW, download the correct .whl file from [ ![Download](https://api.bintray.com/packages/hgomersall/generic/PyFFTW-development-builds/images/download.svg) ](https://bintray.com/hgomersall/generic/PyFFTW-development-builds/_latestVersion#files)  (scroll down!) and install it with `pip install PATH_TO_FILE.whl`.
-
-The bundled python platform [Anaconda](https://www.anaconda.com/download/) will have most of these dependencies installed by default. Best install the missing ones with `pip` (eg. in the Windows commandline, type `pip install vispy`).
-
-Click the `Clone or Download` button at the right, then `Download ZIP`. Unzip to a folder of your choice. Assuming you have python configured as an environment variable and your commandline is in the same folder as the script, start it with
-
-`python pyrespeeder_gui.py`
-
-Otherwise, specify the full paths to `python.exe` and the script.
-
 ### How to use
 1) Load an audio file
 2) Adjust the spectrogram settings, choose a tracing algorithm
@@ -30,7 +11,7 @@ Otherwise, specify the full paths to `python.exe` and the script.
 5) If you are dealing with cyclic wow, you can use sine regression to get more accurate results quickly. Only sample parts of the file (like start and end) with the tracing methods, then select your suspected source medium and perform sine regression over your sampled areas.
 6) Save your traces so you can go back to them later.
 7) Adjust the resampling settings to your liking (see notes below for more instructions)
-8) Click resample.
+8) Press CTRL+R to resample your file according to your traces.
 
 Example of cyclic wow removal:
 ![Imgur](https://i.imgur.com/tc3RDyo.gif)
