@@ -7,11 +7,6 @@ When dealing with audience recordings or ROIOs in general, we are often confront
 
 With this tool, you can sample any number of source > reference pairs. The resulting differential EQ curves are averaged into one output EQ curve that you can then use to process all your sources. The averaging process cancels out local inaccuracies and reinforces the global trend of your recording's EQ problems. The resulting averaged EQ curve should thus allow you to restore the recording to an ideal equalization when you apply it in audacity.
 
-## Installation
-- Install Python 3.6
-- Open the command line (with admin rights). Type `pip install numpy pyqt5 matplotlib pysoundfile`
-- Click the `Clone or Download` button at the right, then `Download ZIP`. Unzip to a folder of your choice.
-
 ![Imgur](https://i.imgur.com/Wei3V43.png)
 
 ## How to Use
