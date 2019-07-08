@@ -1,5 +1,9 @@
 This tools tries to improve tape sources that have many and strong dropouts. It is not useful for digital (full) dropouts.
 
+![GUI preview](https://i.imgur.com/2LjcRlI.png)
+
+![dropouts before - after](https://i.imgur.com/Aot8G39.gif)
+
 There are two modes / algorithms available, each with different benefits and limitations.
 
 1) Heuristic Mode
