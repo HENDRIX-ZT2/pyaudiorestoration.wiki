@@ -8,7 +8,7 @@ Remove tape wow and flutter from audio recordings via their spectra. A simple so
 2) Adjust the spectrogram settings, choose a tracing algorithm
 3) In the spectrum, trace sounds that should be of constant pitch with CTRL+LMB/drag
 4) In the speed chart, move the traces up or down with CTRL+LMB/drag so that overlapping pieces match up. Delete bad traces.
-5) If you are dealing with cyclic wow, you can use sine regression to get more accurate results quickly. Only sample parts of the file (like start and end) with the tracing methods, then select your suspected source medium and perform sine regression over your sampled areas.
+5) If you are dealing with cyclic wow, you can use sine regression to get more accurate results quickly. Only sample parts of the file (like start and end) with the tracing methods, then select your suspected source medium and perform sine regression over your sampled areas. (Note: this is currently - somewhat counterintuitively - done in spectral view)
 6) Save your traces so you can go back to them later.
 7) Adjust the resampling settings to your liking (see notes below for more instructions)
 8) Press CTRL+R to resample your file according to your traces.
@@ -44,8 +44,8 @@ Example of cyclic wow removal:
 - Sine Regression: Sample the master speed curve in some points to get the parameters of cyclic wow in these areas, which are then used to extrapolate the sine over the whole duration.
 
 ### Resampling Modes
-- Linear: Fast, but causes some overtone artifacts. Use during speed curve development and for quick tests.
-- Sinc: Slow, but accurate. No clicks or overtones. About 3-4x slower than Linear, but worth it - use this mode in the end after you have perfected the speed curve. Accurate because of digital sampling theory. [based on endolith (2011) and Hope (2015)]
+- Linear: Fast, but causes some overtone artifacts and dropouts in the high frequency bands. Use during speed curve development and for quick tests.
+- Sinc: Slow, but accurate. No clicks, dropouts, overtones or aliasing artifacts. About 3-4x slower than Linear, but worth it - use this mode in the end after you have perfected the speed curve. Accurate because of digital sampling theory. The `Quality` parameter controls the number of input samples that will contribute to each output sample. Perfect sinc sampling would require an infinite number of samples as the sinc function is, albeit quickly approaching zereo, technically infinite. The default value is a good trade-off between high quality and tolerable speed, and should be sufficient for all intents and purposes. [based on endolith (2011) and Hope (2015)]
 
 ### References
 - Czyzewski et al. (2007). DSP Techniques for Determining "Wow" Distortion. Journal of the Audio Engineering Society. 55.
