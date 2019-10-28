@@ -1,4 +1,8 @@
-Many tape recordings captured prominent hum at either 50 or 60 Hz, and we can use this to bring digital transfers to their original speed. This assumes the hum frequency is constant throughout, so it will not correct any wow or flutter.
+Many tape recordings captured prominent hum at either 50 or 60 Hz, and we can use this to bring digital transfers to their original speed.
+
+### Note:
+- This method assumes the hum frequency is constant throughout, so it will not correct any wow or flutter.
+- This method can be ambiguous if your source is removed from the master by several analog generations, as successive hums will be captured in each copy and may interfere with each other. You may want to investigate the low end in pyrespeeder with huge FFT sizes.
 
 ![Imgur](https://i.imgur.com/OaL7wku.png)
 
