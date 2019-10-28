@@ -5,3 +5,4 @@ See the following pages for more information and detailed instructions:
 - [Wow & Flutter Removal](https://github.com/HENDRIX-ZT2/pyaudiorestoration/wiki/pyrespeeder)
 - [Automatic Speed Matching Using Tape Hum](https://github.com/HENDRIX-ZT2/pyaudiorestoration/wiki/Automatic-Speed-Matching-Using-Tape-Hum)
 - [Automatic Dropout Restoration](https://github.com/HENDRIX-ZT2/pyaudiorestoration/wiki/Automatic-Dropout-Restoration)
+- [Spectral Expander / Decompressor](https://github.com/HENDRIX-ZT2/pyaudiorestoration/wiki/Spectral-Expander)
